@@ -1,0 +1,31 @@
+.box{
+    background: rgb(241, 218, 192);
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.title{
+    color: blue;
+}
+.man{
+    width: 200px;
+    height: 150px;
+
+}
+.text{
+    color: red;
+}
+.wee{
+    color: rgb(47, 255, 71);
+    background: rgba(0, 128, 100, 0.715);
+}
+.hero{
+    color: darkred;
+    background: rgb(120, 244, 211);
+}
+.toy{
+    color: darkred;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
